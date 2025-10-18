@@ -1,0 +1,9 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="ckcn" tvg-name="CKCN FM Sept-Îles" group-title="Radio locale",CKCN 94.1 FM Sept-Îles
+https://playerservices.streamtheworld.com/api/livestream-redirect/CKCN_FM.mp3
+
+#EXTINF:-1 tvg-id="cfel" tvg-name="CFEL FM Québec" group-title="Radio Cogeco",BPM 102.9 Québec
+https://playerservices.streamtheworld.com/api/livestream-redirect/CFELFM_SC.mp3
+
+#EXTINF:-1 tvg-id="cfge" tvg-name="CFGE FM Sherbrooke" group-title="Radio Cogeco",Rythme 93.7 Sherbrooke
+https://playerservices.streamtheworld.com/api/livestream-redirect/CFGEFM_SC.mp3
